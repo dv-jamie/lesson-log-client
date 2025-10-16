@@ -1,0 +1,89 @@
+.card_item {
+    padding: 1.6rem;
+    border: 0.1rem solid #e0e0e0;
+    border-radius: 1.2rem;
+    background: #fff;
+}
+
+.card_header {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.8rem;
+}
+
+.badge {
+    padding: 0.4rem 0.8rem;
+    border-radius: 10rem;
+    background: #888;
+    font-size: 1.4rem;
+    color: #fff;
+}
+
+.badge.PLANNED {
+    background: #fee9c3;
+    color: #FF6F00;
+}
+
+.badge.IN_PROGRESS {
+    background: #DBEAFE;
+    color: #0277BD;
+}
+
+.badge.COMPLETED {
+    background: #d5f5e5;
+    color: #2E7D32;
+}
+
+.badge.REVIEW_NEEDED {
+    background: #FEE2E3;
+    color: #C62828;
+}
+
+.badge.REVIEW_DONE {
+    background: #F3E8FF;
+    color: #6A1B9A;
+}
+
+.icon {
+    cursor: pointer;
+}
+
+.icon:first-of-type {
+    margin-right: 0.6rem;
+}
+
+.memo_tooltip {
+    position: absolute;
+    top: 2rem;
+    right: 1.8rem;
+    max-width: 36rem;
+    padding: 0.8rem 1.2rem;
+    border-radius: 0.8rem;
+    background: #f2f2f2;
+    box-shadow: 0 0.4rem 1.2rem rgba(0, 0, 0, 0.1);;
+    font-size: 1.4rem;
+    line-height: 1.4;
+    z-index: 10;
+}
+
+.memo_tooltip.hidden {
+    display: none;
+}
+
+.card_title {
+    padding: 0.2rem 0;
+    font-size: 1.8rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.card_footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.8rem;
+    color: #6c6c6c;
+    font-size: 1.4rem;
+}

@@ -1,0 +1,22 @@
+.container {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 1.6rem 0.8rem;
+}
+
+.info_wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.8rem;
+}
+
+.info span {
+    font-weight: 600;
+}
+
+.card_list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
